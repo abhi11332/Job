@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+*{
+    font-family: "Poppins", sans-serif;
+}
+
+h1{
+    @apply text-[3rem] font-bold
+}
+h2{
+    @apply text-[2rem] font-bold line leading-[60px]
+}
+h3{
+    @apply text-[1.2rem] pb-[1rem] font-semibold
+}
+.sec-space{
+    padding: 4rem 0;
+}
+.extra-space{
+    @apply pt-[8rem]
+}
+.obj-width{
+    max-width: 1200px;
+    margin: auto;
+}
+.hero{
+    background-color: #1f4a40;
+}
+.hero-box{
+    display: flex;
+}
+@media (max-width:699px) {
+    .fe-box div{
+    width: 40%;
+    /* @apply w-[40%] md:w-[200px] */
+   
+}
+}

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bona+Nova+SC:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@400..700&family=Josefin+Slab:ital,wght@0,100..700;1,100..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./output.css">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<style>
+    html,body{
+        height: 100%;
+        width: 100%;
+    }
+.con {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 1rem; /* Gap between the two divs */
+    flex-wrap: wrap; /* Allow the items to wrap on smaller screens */
+}
+
+.left {
+    background-color: blanchedalmond;
+    /* height: 100%; */
+    text-align: center;
+    padding: 2rem;
+    width: 23%; /* 25% width for the first div */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* height: 100%; */
+}
+
+.profile-img {
+    border-radius: 50%;
+    width: 80%; /* Adjust the size of the image */
+    height: 30%;
+}
+.left p{
+    padding-top: 1.5rem;
+    font-weight: 500;
+}
+
+.right {
+    width: 75%; /* 75% width for the second div */
+    padding: 1rem;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .con {
+        flex-direction: column; /* Stack the divs vertically */
+    }
+
+    .left, .right {
+        width: 100%; /* Both divs will take full width on smaller screens */
+    }
+
+    .profile-img {
+        width: 80px; /* Reduce the image size on smaller screens */
+        height: 80px;
+    }
+}
+
+@media (max-width: 480px) {
+    .left, .right {
+        width: 100%; /* Ensure full width on very small screens */
+    }
+
+    .profile-img {
+        width: 60px; /* Further reduce image size on very small screens */
+        height: 60px;
+    }
+}
+
+
+</style>
+<body class="relative ">
+    <!-- Header section  -->
+     <header class="bg-[#1f4a40] fixed top-0 right-0 w-[100%] z-[999]" id="header">
+        <div class="flex justify-between items-center obj-width">
+            <a href="./index.html"><img class="h-25 ml-5" src="Screenshot_2025-03-25_at_5.45.26_PM-removebg-preview.png" alt=""></a>
+            <ul class="hidden md:flex text-white  justify-end items-center" id="menu">
+                <li><a href="./index.html" class="text-[1.rem] ml-[40px] font-semibold">Home</a></li>
+                <li><a href="./job.html" class="text-[1.1rem] ml-[40px] font-semibold">Browse Jobs</a></li>
+                <li><a href="./contact.html" class="text-[1.1rem] ml-[40px] font-semibold">Contacts</a></li>
+                <li><button class="ml-[40px] mr-[100px] bg-white text-black px-[15px] py-[10px] rounded-2xl text-[1.2rem] shadow-none border-none">Join</button></li>
+            </ul>
+            <div class="md:hidden relative">
+            <i class="fa-solid fa-bars text-white block text-[1.7rem] cursor-pointer mr-[40px]" id="bar"></i>
+            <ul class="md:hidden  text-[#1f4a40]  justify-end items-center block w-[280px] h-auto bg-white absolute top-[70px] right-3 hidden rounded-[13px] transform transition-all duration-300 ease-in-out" id="menus" style="padding: 30px 0; box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2);">
+                <li class="p-[1rem]"><a href="./index.html" class="text-[1.1rem] ml-[40px] font-semibold">Home</a></li>
+                <li class="p-[1rem]"><a href="./job.html" class="text-[1.1rem] ml-[40px] font-semibold">Browse Jobs</a></li>
+                <li class="p-[1rem]"><a href="./contact.html" class="text-[1.1rem] ml-[40px] font-semibold">Contacts</a></li>
+                <li class="p-[1rem]"><button class="ml-[40px] mr-[100px] bg-[#1f4a40] text-white px-[15px] py-[10px] rounded-2xl text-[1.2rem] shadow-none border-none">Join</button></li>
+            </ul>
+        </div>
+        </div>
+     </header>
+
+    
+
+
+    <section class=" obj-width sec-space extra-space relative" id="cv-form">
+       
+        <h1 class="text-center">Resume Generator</h1>
+
+        
+           
+            <div class="contact form-group flex justify-around flex-wrap" id="resume">
+                <div id="contact-form" >
+                    <h3>Personal Information</h3>
+                    <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" name="name" id="nameField"  required class="form-control">
+                </div>
+                <div class="form-group">
+                    <label for="contact">Your Contact Number:</label>
+                    <input type="text"  id="contact"  required class="form-control">
+                    </div>
+                    <div class="form-group">
+                    <label for="address">Address:</label>
+                    <textarea  id="address" required rows="5" class="form-control"></textarea>
+                    </div>
+                   <p class="text-secondary" style="font-size: 1.1rem; margin-bottom: 1rem;">Important Links</p>
+                   <div class="form-group">
+                   <label for="fbField">Facebook:</label>
+                    <input type="text"  id="fbField"   class="form-control">
+                    </div>
+                    <div class="form-group">
+                    <label for="instaField">Instagram:</label>
+                    <input type="text"  id="instaField" class="form-control">
+                    </div>
+                    <div class="form-group">
+                    <label for="emailField">Your Email:</label>
+                    <input type="text"  id="emailField" required class="form-control">
+                    </div>
+                
+                </div>
+
+                <div class="row">
+                    
+                    <div id="contact-form">
+                        <h3>Professional Information</h3>
+                        <!-- <div class="form-group">
+                        <label for="name">Experienced:</label>
+                    <input type="text" name="name" id="name" required class="form-control">
+                    </div> -->
+                    <div class="form-group">
+                        <label for="">Objective:</label>
+                        <textarea id="objectiveField"  class="form-control" rows="5"></textarea>
+                        </div>
+                        <div class="form-group" id="we">
+                            <label for="">Work Experience:</label>
+                            <textarea class="form-control weField" rows="3"></textarea>
+                        </div>
+                        
+                        <div class="flex">
+                            <div class="container text-center" style="margin-bottom: 1rem;" id="addButton">
+                                <button onclick="addNewEField()" class="btn btn-primary btn-sm" style="background-color: rgb(73, 73, 230); padding: 0.5rem; border-radius: 10px; color: #fff; cursor: pointer;">
+                                    Add
+                                </button>
+                            </div>
+                            <div class="container text-center hidden" style="margin-bottom: 1rem;" id="removeButtonContainer">
+                                <button onclick="removeLastField()" class="btn btn-danger btn-sm" style="background-color: rgb(230, 73, 73); padding: 0.5rem; border-radius: 10px; color: #fff; cursor: pointer;">
+                                    Remove
+                                </button>
+                            </div>
+                        </div>
+                                               
+                        
+                        </div>
+                        <div class="form-group" id="eq">
+                        <label for="">Academic Qualification:</label>
+                        <textarea autocomplete="off" class="form-control aqField" rows="3"></textarea>
+                    </div>
+                    <div class="flex">
+                        <div class="container text-center" style="margin-bottom: 1rem;" id="aqAddButton">
+                            <button onclick="addNewAqField()" class="button" style="background-color: rgb(73, 73, 230);padding: 0.5rem;border-radius: 10px;color: #fff; cursor: pointer;">
+                                Add
+                            </button>
+
+                        </div>
+                        <div class="container text-center hidden" style="margin-bottom: 1rem;" id="removeButtonContainerEq">
+                            <button onclick="removeLastEqField()" class="btn btn-danger btn-sm" style="background-color: rgb(230, 73, 73); padding: 0.5rem; border-radius: 10px; color: #fff; cursor: pointer;">
+                                Remove
+                            </button>
+                        </div>
+                    </div>
+                    </div>
+                       
+                    </div>
+                    
+        </div>
+        <button onclick="generateCv()" class="g-btn" id="apply" style=" background-color: rgb(73, 73, 230);">Generate CV</button>
+    </section>
+
+      
+        <footer class="footer mt-[2rem]" id="footer">
+            <div class="obj-width">
+                <div class="top">
+                    <div>
+                        <img class="h-25" src="Screenshot_2025-03-25_at_5.45.26_PM-removebg-preview.png" alt="">
+                        <p>Search yourr desired jobs.</p>
+                    </div>
+                    <div>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-behance"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="bottom">
+                    <div>
+                        <h3>Project</h3>
+                        <a href="#">Changelog</a>
+                        <a href="#">Status</a>
+                        <a href="#">Licence</a>
+                        <a href="#">All Version</a>
+                    </div>
+                    <div>
+                        <h3>Community</h3>
+                        <a href="#">Github</a>
+                        <a href="#">Issues</a>
+                        <a href="#">project</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                    
+                    <div>
+                        <h3>Help</h3>
+                        <a href="#">Support</a>
+                        <a href="#">Troubleshooting</a>
+                        <a href="#">Contact Us</a>
+                    </div>
+                    <div>
+                        <h3>Others</h3>
+                        <a href="#">Terms of Services</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">License</a>
+                    </div>
+                </div>
+            </div>
+            
+        </footer>
+
+<div id="cv-template">
+    <div class="con flex">
+        <!-- First div with 25% width -->
+        <div class="left">
+            <img src="istockphoto-610003972-612x612.jpg" alt="" class="profile-img">
+            
+                <p id="nameT1">Abhishek Kumar</p>
+                <p id="contactT">+91-6299667971</p>
+                <p id="addressT">Kumhartoli, dgyhdgdghd</p>
+                <hr style="background-color: aqua;width: 90%;">
+                <p >
+                    <a id="fbT" href="" style="color: blue;">www.facebook.com</a>
+                </p>
+                <p >
+                    <a id="instaT" href="" style="color: blue;">www.facebook.com</a>
+                </p>
+                <p >
+                    <a id="emailT" href="" style="color: blue;">www.facebook.com</a>
+                </p>
+            
+        </div>
+    
+        <!-- Second div with 75% width -->
+        <div class="right">
+            <h1 id="nameT2">Abhishek Kumar</h1>
+
+            <div class="card mt-4">
+                <div class="card-header " style="background-color: blanchedalmond;text-align: left;padding: 1rem;">
+                    <h3>objective</h3>
+                </div>
+                <div class="card-body mt-[1rem]">
+                    <p id="objectiveT">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ducimus voluptate consectetur eaque doloremque cum illum ipsum, iste ex, mollitia odio quidem libero! Nisi quia quibusdam perspiciatis quae culpa officia reprehenderit, assumenda doloremque ratione voluptates alias, animi libero fugiat ipsum omnis labore cumque ab! Maiores qui laboriosam maxime expedita eum molestiae.</p>
+                </div>
+            </div>
+            <div class="card mt-4">
+                <div class="card-header " style="background-color: blanchedalmond;text-align: left;padding: 1rem;">
+                    <h3>Work Experience</h3>
+                </div>
+                <div class="card-body mt-[1rem]">
+                   <ul class="list-disc text-left" id="weT">
+                    <li class="py-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum libero animi quae non quibusdam quis molestiae vel. Delectus, eveniet ipsum.</li>
+                    <li class="py-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum libero animi quae non quibusdam quis molestiae vel. Delectus, eveniet ipsum.</li>
+                    <li class="py-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum libero animi quae non quibusdam quis molestiae vel. Delectus, eveniet ipsum.</li>
+                   </ul>
+                </div>
+            </div>
+            <div class="card mt-4">
+                <div class="card-header " style="background-color: blanchedalmond;text-align: left;padding: 1rem;">
+                    <h3>Academic Qualification</h3>
+                </div>
+                <div class="card-body mt-[1rem]">
+                   <ul class="list-disc text-left" id="aqT">
+                    <li class="py-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum libero animi quae non quibusdam quis molestiae vel. Delectus, eveniet ipsum.</li>
+                    <li class="py-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum libero animi quae non quibusdam quis molestiae vel. Delectus, eveniet ipsum.</li>
+                    <li class="py-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum libero animi quae non quibusdam quis molestiae vel. Delectus, eveniet ipsum.</li>
+                   </ul>
+                </div>
+            </div>
+            <button onclick="printCv()" class="g-btn" id="apply" style=" background-color: rgb(73, 73, 230);margin-top: 3rem;margin-bottom: 3rem;">Print CV</button>
+        </div>
+        
+    </div>
+    
+    
+</div>
+<script src="./resume.js"></script>
+<script src="./toggle.js"></script>
+       
+</body>
+</html>

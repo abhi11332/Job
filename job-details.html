@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job-Deatils</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bona+Nova+SC:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@400..700&family=Josefin+Slab:ital,wght@0,100..700;1,100..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./output.css">
+<!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+ <!-- <link rel="stylesheet" href="input.css"> -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<!-- <script src="./job-search.js"></script>
+<script src="./job-list.js"></script> -->
+<!-- <script src="./app.js"></script> -->
+</head>
+<style>
+
+</style>
+<body class="relative ">
+   
+    <!-- Header section  -->
+     <header class="bg-[#1f4a40] fixed top-0 right-0 w-[100%] z-[999]">
+        <div class="flex justify-between items-center obj-width">
+            <a href="./index.html"><img class="h-25 ml-5" src="Screenshot_2025-03-25_at_5.45.26_PM-removebg-preview.png" alt=""></a>
+            <ul class="hidden md:flex text-white  justify-end items-center" id="menu">
+                <li><a href="./index.html" class="text-[1.rem] ml-[40px] font-semibold">Home</a></li>
+                <li><a href="./job.html" class="text-[1.1rem] ml-[40px] font-semibold">Browse Jobs</a></li>
+                <li><a href="./contact.html" class="text-[1.1rem] ml-[40px] font-semibold">Contacts</a></li>
+                <li><button class="ml-[40px] mr-[100px] bg-white text-black px-[15px] py-[10px] rounded-2xl text-[1.2rem] shadow-none border-none">Join</button></li>
+            </ul>
+            <div class="md:hidden relative">
+            <i class="fa-solid fa-bars text-white block text-[1.7rem] cursor-pointer mr-[40px]" id="bar"></i>
+            <ul class="md:hidden  text-[#1f4a40]  justify-end items-center block w-[280px] h-auto bg-white absolute top-[70px] right-3 hidden rounded-[13px] transform transition-all duration-300 ease-in-out" id="menus" style="padding: 30px 0; box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2);">
+                <li class="p-[1rem]"><a href="./index.html" class="text-[1.1rem] ml-[40px] font-semibold">Home</a></li>
+                <li class="p-[1rem]"><a href="./job.html" class="text-[1.1rem] ml-[40px] font-semibold">Browse Jobs</a></li>
+                <li class="p-[1rem]"><a href="./contact.html" class="text-[1.1rem] ml-[40px] font-semibold">Contacts</a></li>
+                <li class="p-[1rem]"><button class="ml-[40px] mr-[100px] bg-[#1f4a40] text-white px-[15px] py-[10px] rounded-2xl text-[1.2rem] shadow-none border-none">Join</button></li>
+            </ul>
+        </div>
+        </div>
+     </header>
+
+
+    <!-- <h1 class="extra-space">This is job details</h1> -->
+
+    <div id="jobDetails" class="extra-space obj-width">
+        
+    </div>
+    
+      
+
+
+        <footer class="footer">
+            <div class="obj-width">
+                <div class="top">
+                    <div>
+                        <img class="h-25" src="Screenshot_2025-03-25_at_5.45.26_PM-removebg-preview.png" alt="">
+                        <p>Search yourr desired jobs.</p>
+                    </div>
+                    <div>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-behance"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="bottom">
+                    <div>
+                        <h3>Project</h3>
+                        <a href="#">Changelog</a>
+                        <a href="#">Status</a>
+                        <a href="#">Licence</a>
+                        <a href="#">All Version</a>
+                    </div>
+                    <div>
+                        <h3>Community</h3>
+                        <a href="#">Github</a>
+                        <a href="#">Issues</a>
+                        <a href="#">project</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                    <div>
+                        <h3>Help</h3>
+                        <a href="#">Support</a>
+                        <a href="#">Troubleshooting</a>
+                        <a href="#">Contact Us</a>
+                    </div>
+                    <div>
+                        <h3>Others</h3>
+                        <a href="#">Terms of Services</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">License</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script>
+            document.addEventListener("DOMContentLoaded",()=>{
+                let url = new URLSearchParams(window.location.search);
+                let index = url.get("id");
+
+                let selectJob = jCategory[index];
+
+                let jobDetails = document.getElementById('jobDetails');
+                jobDetails.innerHTML = `
+                <div class="job-header">
+             <div class="job-img-row">
+                <img src=${selectJob.image} alt="">
+            <div>
+            <h2>${selectJob.companyName}</h2>
+            <span>${selectJob.location}</span>
+            </div>
+        </div>
+        <div  class="g-btn" id="applyy">Apply Now</div>
+        </div>
+        <div class="features sec-space obj-width">
+       
+            <div class="fe-box items-center flex justify-between flex-wrap">
+                <div>
+                    <img src="vacancy.png" alt="">
+                    <h3 class="text-[1.2rem] pb-[1rem] font-semibold">Vacancy</h3>
+                    <p>${selectJob.vacancy}</p>
+                </div>
+                <div>
+                    <img src="fe 1.png" alt="">
+                    <h3 class="text-[1.2rem] pb-[1rem] font-semibold">Position</h3>
+                    <p>${selectJob.position}</p>
+                </div>
+                <div>
+                    <img src="hour.png" alt="">
+                    <h3 class="text-[1.2rem] pb-[1rem] font-semibold">Hours</h3>
+                    <p>${selectJob.hours}</p>
+                </div>
+                <div>
+                    <img src="salary.png" alt="">
+                    <h3 class="text-[1.2rem] pb-[1rem] font-semibold">salary</h3>
+                    <p>${selectJob.rate}</p>
+                </div>
+            </div>
+        </div>
+        <div class="job-description sec-space">
+            <h3>Job Description</h3>
+            <p>${selectJob.description}</p>
+            <h3>Employment Status</h3>
+            <p>-${selectJob.avi}</</p>
+
+            <h3>Workplace</h3>
+            <p>${selectJob.workplace}</p>
+
+            <h3>Educational Requirements</h3>
+            <p>${selectJob.degree}</p>
+
+            <h3>Experience Requirements</h3>
+            <p>${selectJob.education}</p>
+        </div>
+                `
+
+                let a = document.getElementById('applyy');
+        a.addEventListener('click',()=>{
+            window.location.href=`./contact.html?id=${selectJob.index}`;
+        })
+            })
+        
+        </script>
+
+    <script src="./script.js"></script>
+      <script src="./toggle.js"> </script> 
+      <!-- <script src="./job-search.js"></script> -->
+     <script src="./job-list.js"></script>
+     <script src="./app.js"></script>
+</body>
+</html>

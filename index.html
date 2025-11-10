@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bona+Nova+SC:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@400..700&family=Josefin+Slab:ital,wght@0,100..700;1,100..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./output.css">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+ <link rel="stylesheet" href="input.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<style>
+
+</style>
+<body class="relative">
+    <!-- Header section  -->
+     <header class="bg-[#1f4a40] fixed top-0 right-0 w-[100%] z-[999]">
+        <div class="flex justify-between items-center obj-width">
+            <a href="./index.html"><img class="h-25 ml-5" src="Screenshot_2025-03-25_at_5.45.26_PM-removebg-preview.png" alt=""></a>
+            <ul class="hidden md:flex text-white  justify-end items-center" id="menu">
+                <li><a href="#" class="text-[1.rem] ml-[40px] font-semibold">Home</a></li>
+                <li><a href="./job.html" class="text-[1.1rem] ml-[40px] font-semibold">Browse Jobs</a></li>
+                <li><a href="./contact.html" class="text-[1.1rem] ml-[40px] font-semibold">Contacts</a></li>
+                <li><button class="ml-[40px] mr-[100px] bg-white text-black px-[15px] py-[10px] rounded-2xl text-[1.2rem] shadow-none border-none">Join</button></li>
+            </ul>
+            <div class="md:hidden relative">
+            <i class="fa-solid fa-bars text-white block text-[1.7rem] cursor-pointer mr-[40px]" id="bar"></i>
+            <ul class="md:hidden  text-[#1f4a40]  justify-end items-center block w-[280px] h-auto bg-white absolute top-[70px] right-3 hidden rounded-[13px] transform transition-all duration-300 ease-in-out" id="menus" style="padding: 30px 0; box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2);">
+                <li class="p-[1rem]"><a href="#" class="text-[1.1rem] ml-[40px] font-semibold">Home</a></li>
+                <li class="p-[1rem]"><a href="./job.html" class="text-[1.1rem] ml-[40px] font-semibold">Browse Jobs</a></li>
+                <li class="p-[1rem]"><a href="./contact.html" class="text-[1.1rem] ml-[40px] font-semibold">Contacts</a></li>
+                <li class="p-[1rem]"><button class="ml-[40px] mr-[100px] bg-[#1f4a40] text-white px-[15px] py-[10px] rounded-2xl text-[1.2rem] shadow-none border-none">Join</button></li>
+            </ul>
+        </div>
+        </div>
+     </header>
+        <section class="hero bg-[#1f4a40]">
+            <div class="hero-box obj-width md:flex md:justify-between md:h-[100vh] items-center flex flex-col-reverse md:flex-row justify-center h-auto" style="padding:8rem 2rem;">
+                <div class="h-left w-[100%] md:w-[45%] text-[#fff]">
+                <h1>
+                    Find the perfect freelance services for your business</h1>
+                    <p>Work with talented people at the most affordable price to get the most out of your time and cost.</p>
+                <div class="search relative">
+                        <input type="text" placeholder="Search Your job here..." class="w-[100%] h-[4rem] rounded-[35px] bg-white placeholder:text-gray-500 px-[15px] text-black font-bold outline-none border-none">
+                        <a href="#" class="absolute top-[12px] right-[20px]  g-btn" style="padding: 9px 30px;">Search</a>
+                </div>
+                </div>
+                <div class="h-right hidden md:flex">
+                <img  src="hero1.png" alt="">
+            </div>
+        </div>
+        </section>
+
+        <section class="features sec-space obj-width">
+            <h2>
+                Need something done?
+            </h2>
+            <p>
+                Most viewed and all-time top-selling services
+            </p>
+            <div class="fe-box items-center flex justify-between flex-wrap">
+                <div>
+                    <img src="fe 1.png" alt="">
+                    <h3 class="text-[1.2rem] pb-[1rem] font-semibold">Post a job</h3>
+                    <p>It's free and easy to post a job. Simply fill in a title, description.</p>
+                </div>
+                <div>
+                    <img src="fe 2.png" alt="">
+                    <h3 class="text-[1.2rem] pb-[1rem] font-semibold">choose freelancers</h3>
+                    <p>It's free and easy to post a job. Simply fill in a title, description.</p>
+                </div>
+                <div>
+                    <img src="fe 3.png" alt="">
+                    <h3 class="text-[1.2rem] pb-[1rem] font-semibold">Pay safely</h3>
+                    <p>It's free and easy to post a job. Simply fill in a title, description.</p>
+                </div>
+                <div>
+                    <img src="fe 4.png" alt="">
+                    <h3 class="text-[1.2rem] pb-[1rem] font-semibold">We're here to help</h3>
+                    <p>It's free and easy to post a job. Simply fill in a title, description.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="jobs sec-space obj-width">
+            <h2>Jobs in demand</h2>
+            <p>Most viewed and all-time top-selling services</p>
+
+            <ul class="job-id">
+                <li data-target = "all" class="active">Recent Jobs</li>
+                <li data-target = "freelancers">Freelancer</li>
+                <li data-target = "fullTime">Full Time</li>
+                <li data-target = "partTime">Part Time</li>
+            </ul>
+            <div class="jobs-conatainer flex justify-around flex-wrap gap-4">
+                <div class="flex justify-around flex-wrap gap-4 jobss">
+                <div class="job" data-item = "fullTime"><img src="google.png" alt="">
+                <h3>Web Developer</h3>
+                <p>₹40,000-₹65000</p>
+                <span>Full Time</span>
+                </div>
+                <div class="job" data-item="freelancers"><img src="uber.png" alt="">
+                    <h3>Freelancer</h3>
+                    <p>₹40,000-₹65000</p>
+                    <span>Freelancer</span>
+                    </div>
+                <div class="job" data-item="partTime"><img src="linkedin.png" alt="">
+                    <h3>Business Associate</h3>
+                    <p>₹40,000-₹65000</p>
+                    <span>Part Time</span>
+                    </div>
+                    <div class="job" data-item="fullTime"><img src="facebook.png" alt="">
+                        <h3>Digital Marketing</h3>
+                        <p>₹40,000-₹65000</p>
+                        <span>Full Time</span>
+                        </div>
+                        <div class="job" data-item="partTime"><img src="yahoo.png" alt="">
+                            <h3>User Experience</h3>
+                            <p>₹40,000-₹65000</p>
+                            <span>Part Time</span>
+                            </div>
+                            <div class="job" data-item="fullTime"><img src="zomato.png" alt="">
+                                <h3>Delivery boy</h3>
+                                <p>₹15000-₹30000</p>
+                                <span>Full Time</span>
+                                </div>
+                                <div class="job" data-item="freelancers"><img src="swiggy.webp" alt="">
+                                    <h3>Customer Support</h3>
+                                    <p>₹15000-₹30000</p>
+                                    <span>Freelancer</span>
+                                    </div>
+                                    <div class="job" data-item="fullTime"><img src="apple.png" alt="">
+                                        <h3>Sells Man</h3>
+                                        <p>₹35000-₹55000</p>
+                                        <span>Full Time</span>
+                                        </div>
+                                            </div>
+                                        <div class="hidden more-jobs jobs-conatainer flex justify-around flex-wrap gap-4">
+                                            <div class="job" data-item = "fullTime"><img src="google.png" alt="">
+                                                <h3>Web Developer</h3>
+                                                <p>₹40,000-₹65000</p>
+                                                <span>Full Time</span>
+                                                </div>
+                                                <div class="job" data-item="freelancers"><img src="uber.png" alt="">
+                                                    <h3>Freelancer</h3>
+                                                    <p>₹40,000-₹6500</p>
+                                                    <span>Freelancer</span>
+                                                    </div>
+                                                <div class="job" data-item="partTime"><img src="linkedin.png" alt="">
+                                                    <h3>Business Associate</h3>
+                                                    <p>₹40,000-₹6500</p>
+                                                    <span>Part Time</span>
+                                                    </div>
+                                                    <div class="job" data-item="fullTime"><img src="facebook.png" alt="">
+                                                        <h3>Digital Marketing</h3>
+                                                        <p>₹40,000-₹65000</p>
+                                                        <span>Full Time</span>
+                                                        </div>
+                                                        <div class="job" data-item="partTime"><img src="yahoo.png" alt="">
+                                                            <h3>User Experience</h3>
+                                                            <p>₹40,000-₹65000</p>
+                                                            <span>Part Time</span>
+                                                            </div>
+                                                            <div class="job" data-item="fullTime"><img src="zomato.png" alt="">
+                                                                <h3>Delivery boy</h3>
+                                                                <p>₹15000-₹30000</p>
+                                                                <span>Full Time</span>
+                                                                </div>
+                                                                <div class="job" data-item="freelancers"><img src="swiggy.webp" alt="">
+                                                                    <h3>Customer Support</h3>
+                                                                    <p>₹15000-₹30000</p>
+                                                                    <span>Freelancer</span>
+                                                                    </div>
+                                                                    <div class="job" data-item="fullTime"><img src="apple.png" alt="">
+                                                                        <h3>Sells Man</h3>
+                                                                        <p>₹35000-₹55000</p>
+                                                                        <span>Full Time</span>
+                                                                        </div>
+                                                                       
+                                            <div class="job" data-item = "fullTime"><img src="coding-Age.png" alt="">
+                                                <h3>Web Developer</h3>
+                                                <p>₹40,000-₹65,000</p>
+                                                <span>Full Time</span>
+                                                </div>
+                                                <div class="job" data-item = "partTime"><img src="Apollo_Hospitals_Logo.svg.png" alt="">
+                                                    <h3>Helper</h3>
+                                                    <p>₹20,000-₹35,000</p>
+                                                    <span>Part Time</span>
+                                                    </div>
+                                                    <div class="job" data-item = "fullTime"><img src="microsoft.png" alt="">
+                                                        <h3>Full Stack Developer</h3>
+                                                        <p>₹80,000-₹125,000</p>
+                                                        <span>Full Time</span>
+                                                        </div>
+                                                        <div class="job" data-item = "freelancers"><img src="Ola-Cabs-Logo.jpg" alt="">
+                                                            <h3>Freelancer</h3>
+                                                            <p>₹40,000-₹65000</p>
+                                                            <span>Freelancer</span>
+                                                            </div>
+                                                            <div class="job" data-item = "partTime"><img src="makemytrip-logo-png_seeklogo-336111.png" alt="">
+                                                                <h3>Tourist Guide</h3>
+                                                                <p>₹50,000-₹75,000</p>
+                                                                <span>Part Time</span>
+                                                                </div>
+                                        </div>
+                                        
+            </div>
+            <div class="items-center justify-center mt-3 show-btn" style="text-align: center;">
+                <button class="bg-[#1f4a40] text-white p-3 items-cente show cursor-pointer" style="border-radius: 10px;">Show More</button>
+            </div>
+        </section>
+
+      
+
+        <section class="trust sec-space obj-width">
+            <h2>Trusted by the World's best</h2>
+            <p>Most viewed and all-time top-selling services</p>
+
+            <div class="t-box">
+                <img src="t1.png" alt="">
+                <img src="t2.png" alt="">
+                <img src="t3.png" alt="">
+                <img src="t4.png" alt="">
+                <img src="t5.png" alt="">
+                <img src="t6.png" alt="">
+            </div>
+        </section>
+
+        <section class="team sec-space obj-width">
+            <h2>Highest Rated Freelancers</h2>
+            <p>Most viewed and all-time top-selling services</p>
+
+            <div class="team-container">
+                <div class="f1-box">
+                    <img src="fl-1.png" alt="">
+                    <h3>Robert Fox</h3>
+                    <div class="skill">
+                        <span id="key">
+                            HTML
+                        </span>
+                        <span id="key">
+                            CSS
+                        </span>
+                        <span id="key">
+                            JS
+                        </span>
+                    </div>
+                    <a href="#" class="g-btn">View Profile</a>
+                </div>
+                <div class="f1-box">
+                    <img src="fl-2.png" alt="">
+                    <h3>Kristin watson</h3>
+                    <div class="skill">
+                        <span id="key">
+                            HTML
+                        </span>
+                        <span id="key">
+                            CSS
+                        </span>
+                        <span id="key">
+                            JS
+                        </span>
+                    </div>
+                    <a href="#" class="g-btn">View Profile</a>
+                </div>
+                <div class="f1-box">
+                    <img src="fl-3.png" alt="">
+                    <h3>Darrell Steward</h3>
+                    <div class="skill">
+                        <span id="key">
+                            HTML
+                        </span>
+                        <span id="key">
+                            CSS
+                        </span>
+                        <span id="key">
+                            JS
+                        </span>
+                    </div>
+                    <a href="#" class="g-btn">View Profile</a>
+                </div>
+                <div class="f1-box">
+                    <img src="fl-4.png" alt="">
+                    <h3>Theresa webb</h3>
+                    <div class="skill">
+                        <span id="key">
+                            HTML
+                        </span>
+                        <span id="key">
+                            CSS
+                        </span>
+                        <span id="key">
+                            JS
+                        </span>
+                    </div>
+                    <a href="#" class="g-btn">View Profile</a>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="obj-width">
+                <div class="top">
+                    <div>
+                        <img class="h-25" src="Screenshot_2025-03-25_at_5.45.26_PM-removebg-preview.png" alt="">
+                        <p>Search yourr desired jobs.</p>
+                    </div>
+                    <div>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-behance"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="bottom">
+                    <div>
+                        <h3>Project</h3>
+                        <a href="#">Changelog</a>
+                        <a href="#">Status</a>
+                        <a href="#">Licence</a>
+                        <a href="#">All Version</a>
+                    </div>
+                    <div>
+                        <h3>Community</h3>
+                        <a href="#">Github</a>
+                        <a href="#">Issues</a>
+                        <a href="#">project</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                    <div>
+                        <h3>Help</h3>
+                        <a href="#">Support</a>
+                        <a href="#">Troubleshooting</a>
+                        <a href="#">Contact Us</a>
+                    </div>
+                    <div>
+                        <h3>Others</h3>
+                        <a href="#">Terms of Services</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">License</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    <script src="./script.js"></script>
+     <script src="./toggle.js">
+
+     </script>
+</body>
+</html>
